@@ -14,5 +14,6 @@ you want when you send your report.
 
 | Date | Researcher |
 |---|---|
+| December 22, 2026 | [Wayne Karlo](https://github.com/waynekarlo) |
 | November 4, 2026 | [z1n-k](https://github.com/z1n-k) |
 | September 3, 2026 | [Anjali Humnabade](https://www.linkedin.com/in/anjali-humnabade-9b803a244) |
